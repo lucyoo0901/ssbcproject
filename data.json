@@ -21,7 +21,7 @@
     },
     {
       "id": "c04",
-      "role": "진상",
+      "role": "진상(깡패)",
       "name": "김명찬"
     },
     {
@@ -425,7 +425,12 @@
           ]
         }
       ],
-      "done": {}
+      "done": {
+        "it02": true,
+        "it04": true,
+        "it05": true,
+        "it09": true
+      }
     },
     {
       "id": "e1",
@@ -677,7 +682,15 @@
           ]
         }
       ],
-      "done": {}
+      "done": {
+        "it01": true,
+        "it02": true,
+        "it03": true,
+        "it04": true,
+        "it05": true,
+        "it09": true,
+        "it10": true
+      }
     },
     {
       "id": "e2",
@@ -815,7 +828,11 @@
           ]
         }
       ],
-      "done": {}
+      "done": {
+        "it05": true,
+        "it03": true,
+        "it02": true
+      }
     },
     {
       "id": "e1p",
@@ -1035,7 +1052,11 @@
           ]
         }
       ],
-      "done": {}
+      "done": {
+        "it05": true,
+        "it02": true,
+        "it09": true
+      }
     },
     {
       "id": "e3",
