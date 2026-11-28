@@ -130,8 +130,8 @@
   ],
   "events": [
     {
-      "id": "e1",
-      "date": "2026-11-22",
+      "id": "e4",
+      "date": "2026-12-01",
       "type": "촬영",
       "title": "촬영 1",
       "start": "13:00",
@@ -150,6 +150,238 @@
       "memo": "13:40까지 1층 로비 집합. 의상은 각자 준비해 주세요.",
       "scenes": [
         {
+          "id": "sc1",
+          "time": "14:00",
+          "no": "S#1",
+          "title": "집 앞",
+          "desc": "전도대상자 픽업",
+          "cast": [
+            "c1",
+            "c2"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1795065066400-glvmqmi.jpg",
+              "cap": "1-1"
+            },
+            {
+              "src": "images/scenes/1795065067792-pxn7yzb.jpg",
+              "cap": "1-2"
+            },
+            {
+              "src": "images/scenes/1795065163431-ziytmt6.jpg",
+              "cap": "1-3"
+            },
+            {
+              "src": "images/scenes/1795065069479-8m0t6tv.jpg",
+              "cap": "1-4"
+            },
+            {
+              "src": "images/scenes/1795065076321-t92rk05.jpg",
+              "cap": "1-5"
+            },
+            {
+              "src": "images/scenes/1795065070913-tsxm7ul.jpg",
+              "cap": "1-6"
+            },
+            {
+              "src": "images/scenes/1795065073584-jb86zuc.jpg",
+              "cap": "1-7"
+            },
+            {
+              "src": "images/scenes/1795065072268-yb25gtq.jpg",
+              "cap": "1-8"
+            },
+            {
+              "src": "images/scenes/1795065075027-wohsdg0.jpg",
+              "cap": "1-9"
+            }
+          ],
+          "locationId": "loc-1gq9qw1",
+          "items": [
+            "it-1jxrtdp"
+          ]
+        },
+        {
+          "id": "sc2",
+          "time": "15:00",
+          "no": "S#2",
+          "title": "집 앞",
+          "desc": "차내 출발",
+          "cast": [
+            "c1",
+            "c2"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1795065201797-0orprxc.jpg",
+              "cap": "2-25"
+            },
+            {
+              "src": "images/scenes/1795065203132-dldi0li.jpg",
+              "cap": "2-26"
+            },
+            {
+              "src": "images/scenes/1795065204603-09vsmqi.jpg",
+              "cap": "2-27"
+            }
+          ],
+          "locationId": "loc-1gq9qw1",
+          "items": [
+            "it-1jxrtdp"
+          ]
+        },
+        {
+          "id": "wkvijzo",
+          "time": "16:30",
+          "no": "S#3",
+          "title": "주행",
+          "desc": "차가 잘나가",
+          "cast": [
+            "c1",
+            "c2"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1795065261098-jhkxh4j.jpg",
+              "cap": "3-1"
+            },
+            {
+              "src": "images/scenes/1795065263687-xxxr8g5.jpg",
+              "cap": "3-2"
+            },
+            {
+              "src": "images/scenes/1795065262266-gnmr9gn.jpg",
+              "cap": "3-3"
+            }
+          ],
+          "locationId": "loc-v8twxs",
+          "items": [
+            "it-1jxrtdp"
+          ]
+        },
+        {
+          "id": "vlqjycm",
+          "time": "17:00",
+          "no": "S#4",
+          "title": "도로 (급커브 / 제동 구간)",
+          "desc": "경사가 심하다...",
+          "cast": [
+            "c1",
+            "c2"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1795065311887-29dsoqv.jpg",
+              "cap": "4-4"
+            },
+            {
+              "src": "images/scenes/1795065313051-l4wck6w.jpg",
+              "cap": "4-5 (서부교회 앞 경사로 S#4-2)"
+            },
+            {
+              "src": "images/scenes/1795065310692-ja6aiaj.jpg",
+              "cap": "4-6"
+            },
+            {
+              "src": "images/scenes/1795072339136-pmrxfxy.jpg",
+              "cap": "4-7"
+            },
+            {
+              "src": "images/scenes/1795072430558-2ofrn3g.jpg",
+              "cap": "4-8"
+            }
+          ],
+          "locationId": "loc-v8twxs",
+          "items": [
+            "it-1jxrtdp"
+          ]
+        },
+        {
+          "id": "8qkdl6l",
+          "time": "16:00",
+          "no": "S#6",
+          "title": "다음날 다시 도로 (깡패 만남)",
+          "desc": "집회 소감",
+          "cast": [
+            "c1",
+            "c2"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1795065480051-qsnuc8z.jpg",
+              "cap": "6-1"
+            },
+            {
+              "src": "images/scenes/1795065481355-jkp0sm7.jpg",
+              "cap": "6-2"
+            },
+            {
+              "src": "images/scenes/1795065482733-mix0elb.jpg",
+              "cap": "6-3"
+            },
+            {
+              "src": "images/scenes/1795065484258-px41tis.jpg",
+              "cap": "6-4"
+            }
+          ],
+          "locationId": "loc-1w7ow62",
+          "items": [
+            "it-1jxrtdp"
+          ]
+        },
+        {
+          "id": "s489sct",
+          "time": "15:30",
+          "no": "S#8",
+          "title": "다시 교회 (결말)",
+          "desc": "새로운 전도",
+          "cast": [
+            "c2",
+            "c3"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1795065535637-oqdrhom.jpg",
+              "cap": "8-1"
+            },
+            {
+              "src": "images/scenes/1795065530532-yamuidf.jpg",
+              "cap": "8-2"
+            },
+            {
+              "src": "images/scenes/1795065531851-mvkwp3t.jpg",
+              "cap": "8-3"
+            },
+            {
+              "src": "images/scenes/1795065533097-v4g8ls5.jpg",
+              "cap": "8-4"
+            },
+            {
+              "src": "images/scenes/1795065534434-isg9trd.jpg",
+              "cap": "8-5"
+            }
+          ],
+          "locationId": "91yaun5",
+          "items": [
+            "it-1jjji5l"
+          ]
+        }
+      ],
+      "done": {},
+      "locationId": "loc-deyym0",
+      "items": [
+        "it-i9od",
+        "it-1d0y3zw",
+        "it-30wf7h",
+        "it-1tbq2ep",
+        "it-jlxqj9",
+        "it-1noh68t",
+        "nq7tb7e",
+        "9ihj4ir"
+      ]
+    },
+    {
           "id": "sc1",
           "time": "14:00",
           "no": "S#1",
