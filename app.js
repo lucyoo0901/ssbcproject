@@ -730,7 +730,9 @@ function renderLightbox() {
 
 /* ---------- 촬영 스케줄 (촬영일만 모아 비교) ---------- */
 function boardHTML() {
-  const days = sortedEvents().filter((e) => e.type === '촬영');
+  const all = sortedEvents().filter((e) => e.type === '촬영');
+  // 지나간 촬영은 맨 뒤로 (남은 촬영 → 지난 촬영, 각각 날짜순)
+  const days = [...all.filter((e) => e.date >= todayKey), ...all.filter((e) => e.date < todayKey)];
   if (!days.length) {
     return '<div class="page"><div class="card"><div class="empty">아직 촬영 일정이 없습니다.</div></div></div>';
   }
@@ -769,9 +771,9 @@ function dayColHTML(e) {
   const castOrder = [];
   scenes.forEach((s) => s.cast.forEach((id) => { if (!castOrder.includes(id)) castOrder.push(id); }));
   return `
-    <section class="bcol">
+    <section class="bcol ${e.date < todayKey ? 'past' : ''}">
       <header class="bcol-head">
-        <button class="date-chip" data-goto="${e.date}">${fmtShort(e.date)} (${WEEK[parseKey(e.date).getDay()]})</button>
+        <button class="date-chip" data-goto="${e.date}">${fmtShort(e.date)} (${WEEK[parseKey(e.date).getDay()]})</button>${e.date < todayKey ? '<span class="past-tag">지난 촬영</span>' : ''}
         <h2>${esc(e.title || '촬영')}</h2>
         <div class="bcol-time">${esc(e.start)}${e.end ? ` – ${esc(e.end)}` : ''}</div>
         <div class="bstats">

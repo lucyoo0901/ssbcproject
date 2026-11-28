@@ -499,6 +499,9 @@ td.dates { display: table-cell; }
   flex: 0 0 380px; border: 1px solid var(--line); border-top: 4px solid var(--shoot);
   border-radius: var(--radius); background: var(--panel); display: flex; flex-direction: column;
 }
+.bcol.past { opacity: .45; transition: opacity .15s; }
+.bcol.past:hover, .bcol.past:focus-within { opacity: .85; }
+.past-tag { align-self: flex-start; font-size: 11px; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 999px; padding: 0 7px; }
 .bcol-head { padding: 12px 14px 10px; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
 .bcol-head .date-chip { align-self: flex-start; }
 .bcol-head h2 { font-size: 17px; }
