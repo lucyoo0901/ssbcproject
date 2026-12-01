@@ -1604,7 +1604,9 @@
       "items": [
         "it05"
       ],
-      "done": {},
+      "done": {
+        "it05": true
+      },
       "scenes": []
     }
   ]
