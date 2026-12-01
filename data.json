@@ -1204,24 +1204,32 @@
           ],
           "images": [
             {
-              "src": "images/scenes/1795071982985-st3fm65.jpg",
-              "cap": "3-10"
+              "src": "images/scenes/1796138159504-a5yoc57.jpg",
+              "cap": "3-1 (드론촬영)"
             },
             {
-              "src": "images/scenes/1795071984167-oz2rcoj.jpg",
-              "cap": "3-11"
+              "src": "images/scenes/1796138161410-cu1twb4.jpg",
+              "cap": "3-2 (드론촬영)"
             },
             {
-              "src": "images/scenes/1795071985331-bmob9k5.jpg",
-              "cap": "3-12"
+              "src": "images/scenes/1796138126190-i7as6ya.jpg",
+              "cap": "3-3 (전진전진)"
             },
             {
-              "src": "images/scenes/1795071986484-efxvpfd.jpg",
-              "cap": "3-15"
+              "src": "images/scenes/1796138127906-v1e4lkp.jpg",
+              "cap": "3-4 (급제동)"
             },
             {
-              "src": "images/scenes/1795071987609-yseviu4.jpg",
-              "cap": "3-16"
+              "src": "images/scenes/1796138129424-ql9prgu.jpg",
+              "cap": "3-5 (코너링, 쏠림)"
+            },
+            {
+              "src": "images/scenes/1796138131076-9um6typ.jpg",
+              "cap": "3-6 (대장 경고)"
+            },
+            {
+              "src": "images/scenes/1796138132495-2tqt6fi.jpg",
+              "cap": "3-7"
             }
           ]
         },
