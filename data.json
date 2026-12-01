@@ -1381,7 +1381,7 @@
       "type": "촬영",
       "title": "촬영 4",
       "start": "14:00",
-      "end": "18:00",
+      "end": "16:00",
       "locationId": "loc01",
       "people": [
         "c05",
@@ -1439,44 +1439,24 @@
           ],
           "images": [
             {
-              "src": "images/scenes/1795074064578-6s3ri9f.jpg",
-              "cap": "8-6"
+              "src": "images/scenes/1796142069284-rg5mt4x.jpg",
+              "cap": "8-1 (마지막 남은 일꾼1)"
             },
             {
-              "src": "images/scenes/1795074065740-o024z60.jpg",
-              "cap": "8-7"
+              "src": "images/scenes/1796142071364-k4z2gen.jpg",
+              "cap": "8-2 (새 일꾼 등장 반응)"
             },
             {
-              "src": "images/scenes/1795074067067-g6fp8lv.jpg",
-              "cap": "8-8"
+              "src": "images/scenes/1796142073302-toajoe5.jpg",
+              "cap": "8-2 (일꾼1 대사)"
             },
             {
-              "src": "images/scenes/1795074069604-p4mw4yb.jpg",
-              "cap": "8-9"
+              "src": "images/scenes/1796142075061-7vlswlx.jpg",
+              "cap": "8-3 (일꾼들 대사 및 준비)"
             },
             {
-              "src": "images/scenes/1795074070777-o6hvrix.jpg",
-              "cap": "8-10"
-            },
-            {
-              "src": "images/scenes/1795074072235-vjpgelj.jpg",
-              "cap": "8-11"
-            },
-            {
-              "src": "images/scenes/1795074068328-i9m1hdl.jpg",
-              "cap": "8-12"
-            },
-            {
-              "src": "images/scenes/1795074073572-s4wcim4.jpg",
-              "cap": "8-13"
-            },
-            {
-              "src": "images/scenes/1795074074917-ha9gh5g.jpg",
-              "cap": "8-14"
-            },
-            {
-              "src": "images/scenes/1795074076021-0zh6i3z.jpg",
-              "cap": "8-15"
+              "src": "images/scenes/1796142076806-yqf5hcb.jpg",
+              "cap": "8-4 (다시, 출발)"
             }
           ]
         },
@@ -1514,7 +1494,6 @@
         }
       ],
       "done": {
-        "it10": true,
         "it02": true,
         "it05": true,
         "it06": true,
