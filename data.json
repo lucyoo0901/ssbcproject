@@ -1587,6 +1587,82 @@
         "it05": true
       },
       "scenes": []
+    },
+    {
+      "id": "hvt7squ",
+      "date": "2026-12-04",
+      "type": "편집",
+      "title": "1차 촬영본에 대한 컷편집",
+      "start": "19:30",
+      "end": "22:00",
+      "locationId": "",
+      "people": [
+        "s01",
+        "s02",
+        "s04"
+      ],
+      "extra": "",
+      "memo": "",
+      "items": [],
+      "done": {},
+      "scenes": []
+    },
+    {
+      "id": "0aqiyqm",
+      "date": "2026-12-13",
+      "type": "편집",
+      "title": "전체 분량 가편집",
+      "start": "19:30",
+      "end": "22:00",
+      "locationId": "",
+      "people": [
+        "s01",
+        "s02",
+        "s04"
+      ],
+      "extra": "",
+      "memo": "",
+      "items": [],
+      "done": {},
+      "scenes": []
+    },
+    {
+      "id": "w26aazb",
+      "date": "2026-12-17",
+      "type": "편집",
+      "title": "음향 반영 최종 편집본",
+      "start": "19:30",
+      "end": "22:00",
+      "locationId": "loc01",
+      "people": [
+        "s01",
+        "s02",
+        "s04"
+      ],
+      "extra": "",
+      "memo": "",
+      "items": [],
+      "done": {},
+      "scenes": []
+    },
+    {
+      "id": "s97xiwk",
+      "date": "2026-12-13",
+      "type": "촬영",
+      "title": "기타 배경 촬영",
+      "start": "14:00",
+      "end": "15:00",
+      "locationId": "",
+      "people": [
+        "s01",
+        "s04",
+        "s09"
+      ],
+      "extra": "",
+      "memo": "",
+      "items": [],
+      "done": {},
+      "scenes": []
     }
   ]
 }
