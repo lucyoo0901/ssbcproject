@@ -1117,7 +1117,9 @@
         "it04",
         "it05",
         "it06",
-        "it07"
+        "it07",
+        "l0al3mi",
+        "nmzc36g"
       ],
       "scenes": [
         {
@@ -1144,48 +1146,36 @@
           ],
           "images": [
             {
-              "src": "images/scenes/1795073899108-g653rek.jpg",
+              "src": "images/scenes/1796136279280-x630u30.jpg",
+              "cap": "6-1 (클로즈업 되었을 때 진상 대사)"
+            },
+            {
+              "src": "images/scenes/1796136280645-v9bcp0p.jpg",
+              "cap": "6-2 "
+            },
+            {
+              "src": "images/scenes/1796136282357-zqthuhx.jpg",
+              "cap": "6-3"
+            },
+            {
+              "src": "images/scenes/1796136274316-wh0gzk8.jpg",
+              "cap": "6-4 (2열 대열로)"
+            },
+            {
+              "src": "images/scenes/1796136271036-dob5olw.jpg",
               "cap": "6-5"
             },
             {
-              "src": "images/scenes/1795073897937-960rtt6.jpg",
+              "src": "images/scenes/1796136272900-g73snde.jpg",
               "cap": "6-6"
             },
             {
-              "src": "images/scenes/1795073901563-r4wyn8l.jpg",
-              "cap": "6-7"
+              "src": "images/scenes/1796136277556-2sf8lcg.jpg",
+              "cap": "6-7 (드론촬영)"
             },
             {
-              "src": "images/scenes/1795073900410-3e6u1lx.jpg",
-              "cap": "6-7"
-            },
-            {
-              "src": "images/scenes/1795073903021-h7bxer0.jpg",
-              "cap": "6-8"
-            },
-            {
-              "src": "images/scenes/1795073904157-gnl1zx4.jpg",
-              "cap": "6-9"
-            },
-            {
-              "src": "images/scenes/1795073905332-eih1vlw.jpg",
-              "cap": "6-10"
-            },
-            {
-              "src": "images/scenes/1795073907784-inkfz3z.jpg",
-              "cap": "6-11"
-            },
-            {
-              "src": "images/scenes/1795073909224-8wzzqjs.jpg",
-              "cap": "6-12"
-            },
-            {
-              "src": "images/scenes/1795073906674-q9wnjqe.jpg",
-              "cap": "6-13"
-            },
-            {
-              "src": "images/scenes/1795073910652-3t8z2pw.jpg",
-              "cap": "6-14"
+              "src": "images/scenes/1796136275973-xi7wteu.jpg",
+              "cap": "6-8 (드론촬영 or 일반카메라 촬영)"
             }
           ]
         },
@@ -1513,15 +1503,18 @@
         "s05",
         "s06",
         "s07",
+        "s08",
         "s09"
       ],
       "extra": "",
       "memo": "12:40까지 교회 1층 로비로 집합",
       "items": [
         "it02",
+        "it04",
         "it05",
         "it06",
-        "it07"
+        "it07",
+        "nmzc36g"
       ],
       "scenes": [
         {
