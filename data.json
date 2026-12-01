@@ -1514,7 +1514,11 @@
         }
       ],
       "done": {
-        "it10": true
+        "it10": true,
+        "it02": true,
+        "it05": true,
+        "it06": true,
+        "it07": true
       }
     },
     {
