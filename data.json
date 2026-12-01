@@ -357,7 +357,7 @@
     },
     {
       "id": "it08",
-      "name": "초록 배경",
+      "name": "크로마키",
       "owner": "미선부 대여"
     },
     {
@@ -383,6 +383,11 @@
     {
       "id": "l0al3mi",
       "name": "연대 주차권",
+      "owner": "유영진"
+    },
+    {
+      "id": "nmzc36g",
+      "name": "검은 모자",
       "owner": "유영진"
     }
   ],
@@ -722,7 +727,6 @@
       "extra": "",
       "memo": "",
       "items": [
-        "it01",
         "it02",
         "it03",
         "it04",
@@ -841,7 +845,10 @@
       "done": {
         "it05": true,
         "it03": true,
-        "it02": true
+        "it02": true,
+        "it06": true,
+        "it07": true,
+        "it09": true
       }
     },
     {
@@ -1065,7 +1072,10 @@
         "it05": true,
         "it02": true,
         "it09": true,
-        "it10": true
+        "it10": true,
+        "it06": true,
+        "it07": true,
+        "it08": true
       }
     },
     {
@@ -1470,7 +1480,11 @@
       ],
       "done": {
         "it09": true,
-        "it11": true
+        "it11": true,
+        "it02": true,
+        "it05": true,
+        "it06": true,
+        "it07": true
       }
     },
     {
