@@ -1182,7 +1182,7 @@
         {
           "id": "e3-sc02",
           "time": "08:30",
-          "no": "S#3",
+          "no": "S#3, 4",
           "title": "주행",
           "desc": "기름 대원들이 엔진 피스톤을 밀기 위해 전력을 다해 달려간다.",
           "locationId": "loc07",
@@ -1217,68 +1217,26 @@
             },
             {
               "src": "images/scenes/1796138127906-v1e4lkp.jpg",
-              "cap": "3-4 (급제동)"
+              "cap": "4-1 (급제동)"
             },
             {
               "src": "images/scenes/1796138129424-ql9prgu.jpg",
-              "cap": "3-5 (코너링, 쏠림)"
+              "cap": "4-2 (코너링, 쏠림)"
             },
             {
               "src": "images/scenes/1796138131076-9um6typ.jpg",
-              "cap": "3-6 (대장 경고)"
+              "cap": "4-3 (대장 경고)"
             },
             {
               "src": "images/scenes/1796138132495-2tqt6fi.jpg",
-              "cap": "3-7"
-            }
-          ]
-        },
-        {
-          "id": "e3-sc03",
-          "time": "09:00",
-          "no": "S#4-1",
-          "title": "도로 (급커브 / 제동 구간)",
-          "desc": "급커브 / 제동 구간",
-          "locationId": "loc07",
-          "cast": [
-            "c05",
-            "c06",
-            "c07",
-            "c08",
-            "c09",
-            "c10",
-            "c11",
-            "c12",
-            "c13",
-            "c14",
-            "c15"
-          ],
-          "items": [
-            "it09"
-          ],
-          "images": [
-            {
-              "src": "images/scenes/1795073437461-plfy6lk.jpg",
-              "cap": "4-17"
-            },
-            {
-              "src": "images/scenes/1795073438627-xs0hyuy.jpg",
-              "cap": "4-18"
-            },
-            {
-              "src": "images/scenes/1795073440965-705pg3e.jpg",
-              "cap": "4-19"
-            },
-            {
-              "src": "images/scenes/1795073439835-oohghbl.jpg",
-              "cap": "4-26"
+              "cap": "4-4"
             }
           ]
         },
         {
           "id": "e3-sc04",
           "time": "10:00",
-          "no": "S#4-2",
+          "no": "S#4",
           "title": "도로 (급커브 / 제동 구간)",
           "desc": "일꾼 사라짐 구간",
           "locationId": "loc03",
@@ -1300,60 +1258,48 @@
           ],
           "images": [
             {
-              "src": "images/scenes/1795072962421-gxa5aw6.jpg",
-              "cap": "4-29"
+              "src": "images/scenes/1796139554997-2qiy4mm.jpg",
+              "cap": "4-1 (경사로 골목에서 촬영)"
             },
             {
-              "src": "images/scenes/1795072963617-zb4y44z.jpg",
-              "cap": "4-29"
+              "src": "images/scenes/1796139557034-9aq2jbu.jpg",
+              "cap": "4-2"
             },
             {
-              "src": "images/scenes/1795072977554-euhlqfs.jpg",
-              "cap": "4-13"
+              "src": "images/scenes/1796139558750-mtn4sfc.jpg",
+              "cap": "4-3 (사라짐 1)"
             },
             {
-              "src": "images/scenes/1795072973904-00n4x99.jpg",
-              "cap": "4-14"
+              "src": "images/scenes/1796139560895-30mh2xd.jpg",
+              "cap": "4-4"
             },
             {
-              "src": "images/scenes/1795072964716-zxpyzem.jpg",
-              "cap": "4-20"
+              "src": "images/scenes/1796139566518-oacvpw0.jpg",
+              "cap": "4-5"
             },
             {
-              "src": "images/scenes/1795072967260-nwytj9g.jpg",
-              "cap": "4-20"
+              "src": "images/scenes/1796139583929-3i8pq8b.jpg",
+              "cap": "4-6 (사라짐 2)"
             },
             {
-              "src": "images/scenes/1795072965944-qh72tvc.jpg",
-              "cap": "4-21"
+              "src": "images/scenes/1796139586552-nc7psmf.jpg",
+              "cap": "4-7 (사라짐 2)"
             },
             {
-              "src": "images/scenes/1795072968619-zr44f97.jpg",
-              "cap": "4-21"
+              "src": "images/scenes/1796139589729-j8r7uqn.jpg",
+              "cap": "4-8"
             },
             {
-              "src": "images/scenes/1795072969970-5pkjcgg.jpg",
-              "cap": "4-22"
+              "src": "images/scenes/1796139593298-su22cpd.jpg",
+              "cap": "4-9"
             },
             {
-              "src": "images/scenes/1795072975291-9x8ogk1.jpg",
-              "cap": "4-23"
+              "src": "images/scenes/1796139602158-4v19ybd.jpg",
+              "cap": "4-10"
             },
             {
-              "src": "images/scenes/1795072971410-7ynv82t.jpg",
-              "cap": "4-24"
-            },
-            {
-              "src": "images/scenes/1795072972525-85o8dbi.jpg",
-              "cap": "4-25"
-            },
-            {
-              "src": "images/scenes/1795072961168-073bv38.jpg",
-              "cap": "4-27"
-            },
-            {
-              "src": "images/scenes/1795072978800-mxqw8fm.jpg",
-              "cap": "4-28"
+              "src": "images/scenes/1796139659069-c90age1.jpg",
+              "cap": "4-11"
             }
           ]
         },
