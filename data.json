@@ -1433,7 +1433,9 @@
         "it05": true,
         "it06": true,
         "it07": true,
-        "it10": true
+        "it10": true,
+        "it09": true,
+        "it11": true
       }
     },
     {
@@ -1453,7 +1455,7 @@
         "s05"
       ],
       "extra": "전도사님",
-      "memo": "말씀 시간 동안 뒤에서 촬영, 그리고 말씀 끝나고 앞에서 다같이 정면 촬영",
+      "memo": "말씀 끝나고 잠시 촬영",
       "items": [
         "it02",
         "it04",
@@ -1677,7 +1679,8 @@
         "it05": true,
         "it06": true,
         "it07": true,
-        "it10": true
+        "it10": true,
+        "it09": true
       }
     },
     {
