@@ -1394,18 +1394,8 @@
               "cap": "2-8 (일꾼 대답 2)"
             }
           ]
-        }
-      ],
-      "done": {
-        "it09": true,
-        "it11": true,
-        "it02": true,
-        "it05": true,
-        "it06": true,
-        "it07": true
-      }
-    },
-    {
+        },
+        {
           "id": "e3-sc06",
           "time": "15:00",
           "no": "S#10",
@@ -1648,16 +1638,6 @@
               "cap": "2-8 (일꾼 대답 2)"
             }
           ]
-        }
-      ],
-      "done": {
-        "it09": true,
-        "it11": true,
-        "it02": true,
-        "it05": true,
-        "it06": true,
-        "it07": true
-          }
         },
         {
           "id": "e4-sc03",
@@ -1698,7 +1678,7 @@
         "it06": true,
         "it07": true,
         "it10": true
-      }
+        }
     },
     {
       "id": "d0xy7v2",
