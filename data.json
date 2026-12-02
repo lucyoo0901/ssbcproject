@@ -1385,6 +1385,65 @@
         "it07": true
       }
     },
+     {
+      "id": "e0'",
+      "date": "2026-11-21",
+      "type": "촬영",
+      "title": "촬영 0",
+      "start": "20:00",
+      "end": "20:20",
+      "locationId": "loc02",
+      "people": [
+        "c01",
+        "c02",
+        "s01",
+        "s02",
+        "s04",
+        "s05",
+        "s06",
+        "s09"
+      ],
+      "extra": "전도사님",
+      "memo": "말씀 시간 동안 뒤에서 촬영, 그리고 말씀 끝나고 앞에서 다같이 정면 촬영",
+      "items": [
+        "it02",
+        "it04",
+        "it05"
+      ],
+      "scenes": [
+        {
+          "id": "e0'-sc01",
+          "time": "17:30",
+          "no": "S#5",
+          "title": "주차된 차 (말씀 시간)",
+          "desc": "말씀 듣는 전도대상자",
+          "locationId": "loc02",
+          "cast": [
+            "c01",
+            "c02"
+          ],
+          "items": [
+            "it09"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1795065442403-7usbjyr.jpg",
+              "cap": "5-1"
+            },
+            {
+              "src": "images/scenes/1795065413231-47t3tob.jpg",
+              "cap": "5-2"
+            }
+          ]
+        }
+      ],
+      "done": {
+        "it02": true,
+        "it04": true,
+        "it05": true,
+        "it09": true
+      }
+    },
     {
       "id": "e4",
       "date": "2026-12-06",
