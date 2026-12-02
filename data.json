@@ -1406,6 +1406,47 @@
       }
     },
     {
+          "id": "e3-sc06",
+          "time": "15:00",
+          "no": "S#10",
+          "title": "상암교회 부지 (에필로그)",
+          "desc": "다음 더 큰 전도를 앞둔 우리",
+          "locationId": "loc09",
+          "cast": [
+            "c05",
+            "c06",
+            "c07",
+            "c08",
+            "c09",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14",
+            "c15"
+          ],
+          "items": [],
+          "images": [
+            {
+              "src": "images/scenes/1795074211592-fviaahg.jpg",
+              "cap": "10-1"
+            },
+            {
+              "src": "images/scenes/1795074213039-1iyz3f9.jpg",
+              "cap": "10-2"
+            }
+          ]
+        }
+      ],
+      "done": {
+        "it02": true,
+        "it05": true,
+        "it06": true,
+        "it07": true,
+        "it10": true
+      }
+    },
+    {
       "id": "e0'",
       "date": "2026-12-12",
       "type": "촬영",
@@ -1548,6 +1589,78 @@
         },
         {
           "id": "e4-sc02",
+          "time": "11:00",
+          "no": "S#1",
+          "title": "집 앞",
+          "desc": "일꾼들 등장씬\n*11시 촬영 시작 가능하면 진행, 시간 촉박하면 S#10 서울상암부지 촬영 진행",
+          "locationId": "loc04",
+          "cast": [
+            "c05",
+            "c06",
+            "c07",
+            "c08",
+            "c09",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14",
+            "c15"
+          ],
+          "items": [
+            "it09"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1796141154239-pwa8zbq.jpg",
+              "cap": "1-1 (1씬 연결컷)"
+            },
+            {
+              "src": "images/scenes/1796141156130-9t6rfuf.jpg",
+              "cap": "2-1 (등장, 뒷모습)"
+            },
+            {
+              "src": "images/scenes/1796141158676-umgxc6v.jpg",
+              "cap": "2-2 (출발 자세, 뒷모습)"
+            },
+            {
+              "src": "images/scenes/1796141160539-ppz32as.jpg",
+              "cap": "2-3 (대장 대사)"
+            },
+            {
+              "src": "images/scenes/1796141167004-c14rmmh.jpg",
+              "cap": "2-4 (달려가는 모습)"
+            },
+            {
+              "src": "images/scenes/1796141168471-mp8s3jx.jpg",
+              "cap": "2-5 (차량미는 모습)"
+            },
+            {
+              "src": "images/scenes/1796141162767-hre7v7f.jpg",
+              "cap": "2-6 (일꾼 소개)"
+            },
+            {
+              "src": "images/scenes/1796141164218-1m6fgut.jpg",
+              "cap": "2-7 (일꾼 대답 1)"
+            },
+            {
+              "src": "images/scenes/1796141165581-sh1m2ud.jpg",
+              "cap": "2-8 (일꾼 대답 2)"
+            }
+          ]
+        }
+      ],
+      "done": {
+        "it09": true,
+        "it11": true,
+        "it02": true,
+        "it05": true,
+        "it06": true,
+        "it07": true
+          }
+        },
+        {
+          "id": "e4-sc03",
           "time": "15:00",
           "no": "S#10",
           "title": "상암교회 부지 (에필로그)",
