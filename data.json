@@ -1845,7 +1845,16 @@
           "locationId": "loc07",
           "cast": [],
           "items": [],
-          "images": []
+          "images": [
+            {
+              "src": "images/scenes/1796311123794-tw9ve9o.jpg",
+              "cap": "3-1 (드론촬영)"
+            },
+            {
+              "src": "images/scenes/1796311125622-cx2w6bt.jpg",
+              "cap": "3-2 (드론촬영)"
+            }
+          ]
         },
         {
           "id": "phoqbv7",
