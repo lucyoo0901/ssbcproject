@@ -1853,19 +1853,40 @@
             {
               "src": "images/scenes/1796311125622-cx2w6bt.jpg",
               "cap": "3-2 (드론촬영)"
+            },
+            {
+              "src": "images/scenes/1796313824927-svksmoq.jpg",
+              "cap": "배경촬영 4-1"
+            },
+            {
+              "src": "images/scenes/1796313827507-cvcgn44.jpg",
+              "cap": "배경촬영 4-2"
+            },
+            {
+              "src": "images/scenes/1796313828867-azwtfou.jpg",
+              "cap": "배경촬영 5"
             }
           ]
         },
         {
           "id": "phoqbv7",
           "time": "08:30",
-          "no": "S#5",
+          "no": "S#4",
           "title": "도로 (급커브 / 제동 구간)",
           "desc": "",
           "locationId": "ra0sglt",
           "cast": [],
           "items": [],
-          "images": []
+          "images": [
+            {
+              "src": "images/scenes/1796313800146-os4xfvm.jpg",
+              "cap": "배경촬영 3-1"
+            },
+            {
+              "src": "images/scenes/1796313802457-m2jxd6f.jpg",
+              "cap": "배경촬영 3-2"
+            }
+          ]
         },
         {
           "id": "gs2ve4d",
@@ -1884,6 +1905,18 @@
             {
               "src": "images/scenes/1796310996924-zvilcsz.jpg",
               "cap": "6-4 (드론촬영)"
+            },
+            {
+              "src": "images/scenes/1796313734186-a4ndwik.jpg",
+              "cap": "배경촬영 1-1"
+            },
+            {
+              "src": "images/scenes/1796313735697-ly6hqw8.jpg",
+              "cap": "배경촬영 1-2"
+            },
+            {
+              "src": "images/scenes/1796313732508-eci1u80.jpg",
+              "cap": "배경촬영 2"
             }
           ]
         }
