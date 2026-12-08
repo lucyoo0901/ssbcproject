@@ -1394,37 +1394,6 @@
               "cap": "2-8 (일꾼 대답 2)"
             }
           ]
-        },
-        {
-          "id": "e3-sc06",
-          "time": "11:30",
-          "no": "S#10",
-          "title": "상암교회 부지 (에필로그)",
-          "desc": "S#1촬영 불가시 혹은 시간이 남을 경우, 해당 씬 촬영. 불가피하게 촬영 불가한 일꾼 배역은 빼도 됨.",
-          "locationId": "loc09",
-          "cast": [
-            "c06",
-            "c07",
-            "c08",
-            "c09",
-            "c10",
-            "c11",
-            "c12",
-            "c13",
-            "c14",
-            "c15"
-          ],
-          "items": [],
-          "images": [
-            {
-              "src": "images/scenes/1795074211592-fviaahg.jpg",
-              "cap": "10-1"
-            },
-            {
-              "src": "images/scenes/1795074213039-1iyz3f9.jpg",
-              "cap": "10-2"
-            }
-          ]
         }
       ],
       "done": {
@@ -1599,40 +1568,16 @@
           ],
           "images": [
             {
+              "src": "images/scenes/1796703402190-qq2h059.jpg",
+              "cap": "1-1 (차량 전면부)"
+            },
+            {
               "src": "images/scenes/1796141154239-pwa8zbq.jpg",
-              "cap": "1-1 (1씬 연결컷)"
+              "cap": "1-2 (1씬 연결컷)"
             },
             {
               "src": "images/scenes/1796141156130-9t6rfuf.jpg",
               "cap": "2-1 (등장, 뒷모습)"
-            },
-            {
-              "src": "images/scenes/1796141158676-umgxc6v.jpg",
-              "cap": "2-2 (출발 자세, 뒷모습)"
-            },
-            {
-              "src": "images/scenes/1796141160539-ppz32as.jpg",
-              "cap": "2-3 (대장 대사)"
-            },
-            {
-              "src": "images/scenes/1796141167004-c14rmmh.jpg",
-              "cap": "2-4 (달려가는 모습)"
-            },
-            {
-              "src": "images/scenes/1796141168471-mp8s3jx.jpg",
-              "cap": "2-5 (차량미는 모습)"
-            },
-            {
-              "src": "images/scenes/1796141162767-hre7v7f.jpg",
-              "cap": "2-6 (일꾼 소개)"
-            },
-            {
-              "src": "images/scenes/1796141164218-1m6fgut.jpg",
-              "cap": "2-7 (일꾼 대답 1)"
-            },
-            {
-              "src": "images/scenes/1796141165581-sh1m2ud.jpg",
-              "cap": "2-8 (일꾼 대답 2)"
             }
           ]
         },
