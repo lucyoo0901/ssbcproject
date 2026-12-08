@@ -1397,7 +1397,7 @@
         },
         {
           "id": "e4-sc01",
-          "time": "11:00",
+          "time": "12:00",
           "no": "S#8",
           "title": "다시 교회 (결말)",
           "desc": "새로운 전도",
@@ -1405,12 +1405,14 @@
           "cast": [
             "c06",
             "c07",
+            "c08",
             "c09",
             "c10",
             "c11",
             "c12",
             "c13",
-            "c14"
+            "c14",
+            "c15"
           ],
           "items": [
             "it10"
@@ -1446,31 +1448,41 @@
         "it07": true,
         "it10": true,
         "it09": true,
-        "it11": true
+        "it11": true,
+        "it04": true,
+        "l0al3mi": true,
+        "nmzc36g": true,
+        "it12": true
       }
     },
     {
       "id": "e0'",
       "date": "2026-12-12",
       "type": "촬영",
-      "title": "촬영 0'",
+      "title": "촬영 5",
       "start": "20:00",
-      "end": "20:20",
+      "end": "21:00",
       "locationId": "loc02",
       "people": [
         "c01",
         "c02",
+        "c05",
+        "c06",
+        "c09",
         "s01",
         "s02",
         "s04",
-        "s05"
+        "s09"
       ],
       "extra": "전도사님",
       "memo": "말씀 끝나고 잠시 촬영",
       "items": [
         "it02",
         "it04",
-        "it05"
+        "it05",
+        "it06",
+        "it07",
+        "it08"
       ],
       "scenes": [
         {
@@ -1478,7 +1490,7 @@
           "time": "20:00",
           "no": "S#5",
           "title": "주차된 차 (말씀 시간)",
-          "desc": "말씀 듣는 전도대상자",
+          "desc": "말씀시간 촬영",
           "locationId": "",
           "cast": [
             "c01",
@@ -1497,13 +1509,80 @@
               "cap": "5-2"
             }
           ]
+        },
+        {
+          "id": "2m7wibr",
+          "time": "19:00",
+          "no": "S#6",
+          "title": "다음날 다시 도로 (깡패 만남)",
+          "desc": "전도대상자 누락 장면 촬영/녹음",
+          "locationId": "loc01",
+          "cast": [
+            "c02"
+          ],
+          "items": [
+            "it09"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1796704431044-tvsx6wi.jpg",
+              "cap": "6-1 (뭐 저런게)"
+            },
+            {
+              "src": "images/scenes/1796704432577-xced8b1.jpg",
+              "cap": "4-1 (감탄사 녹음)"
+            }
+          ]
+        },
+        {
+          "id": "e6grn8n",
+          "time": "18:00",
+          "no": "S#3",
+          "title": "최후의 순간",
+          "desc": "차량 이동 장면 촬영",
+          "locationId": "loc01",
+          "cast": [
+            "c05",
+            "c06"
+          ],
+          "items": [
+            "it09"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1796704697122-bzofwam.jpg",
+              "cap": ""
+            }
+          ]
+        },
+        {
+          "id": "n2hram0",
+          "time": "18:30",
+          "no": "S#5",
+          "title": "주차된 차 (말씀 시간)",
+          "desc": "연결 장면 촬영",
+          "locationId": "loc01",
+          "cast": [
+            "c05",
+            "c09"
+          ],
+          "items": [],
+          "images": [
+            {
+              "src": "images/scenes/1796704760007-45cg3zd.jpg",
+              "cap": ""
+            }
+          ]
         }
       ],
       "done": {
         "it02": true,
         "it04": true,
         "it05": true,
-        "it09": true
+        "it09": true,
+        "it06": true,
+        "it07": true,
+        "it08": true
       }
     },
     {
@@ -1545,12 +1624,12 @@
         "nmzc36g"
       ],
       "scenes": [
-                {
+        {
           "id": "e4-sc02",
           "time": "09:00",
           "no": "S#1",
           "title": "집 앞",
-          "desc": "*12/5일 촬영 완료하면 생략.",
+          "desc": "",
           "locationId": "loc04",
           "cast": [
             "c05",
@@ -1564,7 +1643,8 @@
             "c14"
           ],
           "items": [
-            "it09"
+            "it09",
+            "it10"
           ],
           "images": [
             {
@@ -1572,21 +1652,25 @@
               "cap": "1-1 (차량 전면부)"
             },
             {
-              "src": "images/scenes/1796141154239-pwa8zbq.jpg",
+              "src": "images/scenes/1796703858477-wgjd79h.jpg",
               "cap": "1-2 (1씬 연결컷)"
             },
             {
-              "src": "images/scenes/1796141156130-9t6rfuf.jpg",
+              "src": "images/scenes/1796703870664-g0a7dbn.jpg",
               "cap": "2-1 (등장, 뒷모습)"
+            },
+            {
+              "src": "images/scenes/1796704212363-dr0ey88.jpg",
+              "cap": "8-1 (차량 풀샷)"
             }
           ]
         },
         {
           "id": "e4-sc03",
-          "time": "12:00",
+          "time": "10:00",
           "no": "S#10",
           "title": "상암교회 부지 (에필로그)",
-          "desc": "다음 더 큰 전도를 앞둔 우리",
+          "desc": "상암교회 촬영",
           "locationId": "loc09",
           "cast": [
             "c05",
@@ -1610,6 +1694,58 @@
               "cap": "10-2"
             }
           ]
+        },
+        {
+          "id": "7x4mexc",
+          "time": "11:00",
+          "no": "S#4",
+          "title": "도로 (급커브 / 제동 구간)",
+          "desc": "차량 네비게이션 (가능시)",
+          "locationId": "loc03",
+          "cast": [],
+          "items": [
+            "it02",
+            "it04",
+            "it05",
+            "it09"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1796704156178-rxzxhki.jpg",
+              "cap": "네비(어린이보호구역)"
+            },
+            {
+              "src": "images/scenes/1796704157836-y3fopc0.jpg",
+              "cap": "네비(도착지주변)"
+            }
+          ]
+        },
+        {
+          "id": "alh2c77",
+          "time": "11:00",
+          "no": "S#3",
+          "title": "주행",
+          "desc": "후시녹음",
+          "locationId": "",
+          "cast": [
+            "c06",
+            "c07",
+            "c09",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14"
+          ],
+          "items": [
+            "it05"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1796705040738-0fiqy7q.jpg",
+              "cap": ""
+            }
+          ]
         }
       ],
       "done": {
@@ -1618,7 +1754,8 @@
         "it06": true,
         "it07": true,
         "it10": true,
-        "it09": true
+        "it09": true,
+        "it04": true
       }
     },
     {
@@ -1872,8 +2009,8 @@
       "date": "2026-12-12",
       "type": "촬영",
       "title": "기타 배경 촬영2",
-      "start": "14:00",
-      "end": "14:30",
+      "start": "13:00",
+      "end": "15:00",
       "locationId": "loc01",
       "people": [
         "s04"
@@ -1885,7 +2022,7 @@
       "scenes": [
         {
           "id": "ce095k5",
-          "time": "14:00",
+          "time": "13:00",
           "no": "S#1~2",
           "title": "집 앞 (낮)",
           "desc": "",
