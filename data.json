@@ -1394,6 +1394,49 @@
               "cap": "2-8 (일꾼 대답 2)"
             }
           ]
+        },
+        {
+          "id": "e4-sc01",
+          "time": "11:00",
+          "no": "S#8",
+          "title": "다시 교회 (결말)",
+          "desc": "새로운 전도",
+          "locationId": "loc05",
+          "cast": [
+            "c06",
+            "c07",
+            "c09",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14"
+          ],
+          "items": [
+            "it10"
+          ],
+          "images": [
+            {
+              "src": "images/scenes/1796142069284-rg5mt4x.jpg",
+              "cap": "8-1 (마지막 남은 일꾼1)"
+            },
+            {
+              "src": "images/scenes/1796142071364-k4z2gen.jpg",
+              "cap": "8-2 (새 일꾼 등장 반응)"
+            },
+            {
+              "src": "images/scenes/1796142073302-toajoe5.jpg",
+              "cap": "8-2 (일꾼1 대사)"
+            },
+            {
+              "src": "images/scenes/1796142075061-7vlswlx.jpg",
+              "cap": "8-3 (일꾼들 대사 및 준비)"
+            },
+            {
+              "src": "images/scenes/1796142076806-yqf5hcb.jpg",
+              "cap": "8-4 (다시, 출발)"
+            }
+          ]
         }
       ],
       "done": {
@@ -1502,50 +1545,7 @@
         "nmzc36g"
       ],
       "scenes": [
-        {
-          "id": "e4-sc01",
-          "time": "11:00",
-          "no": "S#8",
-          "title": "다시 교회 (결말)",
-          "desc": "새로운 전도",
-          "locationId": "loc05",
-          "cast": [
-            "c06",
-            "c07",
-            "c09",
-            "c10",
-            "c11",
-            "c12",
-            "c13",
-            "c14"
-          ],
-          "items": [
-            "it10"
-          ],
-          "images": [
-            {
-              "src": "images/scenes/1796142069284-rg5mt4x.jpg",
-              "cap": "8-1 (마지막 남은 일꾼1)"
-            },
-            {
-              "src": "images/scenes/1796142071364-k4z2gen.jpg",
-              "cap": "8-2 (새 일꾼 등장 반응)"
-            },
-            {
-              "src": "images/scenes/1796142073302-toajoe5.jpg",
-              "cap": "8-2 (일꾼1 대사)"
-            },
-            {
-              "src": "images/scenes/1796142075061-7vlswlx.jpg",
-              "cap": "8-3 (일꾼들 대사 및 준비)"
-            },
-            {
-              "src": "images/scenes/1796142076806-yqf5hcb.jpg",
-              "cap": "8-4 (다시, 출발)"
-            }
-          ]
-        },
-        {
+                {
           "id": "e4-sc02",
           "time": "09:00",
           "no": "S#1",
